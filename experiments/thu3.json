@@ -1,0 +1,14 @@
+{
+  "note": "Thử lật ngang để xem augmentation đơn giản có giúp nhận diện tốt hơn không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,14 @@
+{
+  "note": "Thử mosaic để xem ghép ảnh nâng cao có cải thiện nhận diện vật thể không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
