@@ -1,0 +1,80 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "Thử lật ngang để xem augmentation đơn giản có giúp nhận diện tốt hơn không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 1
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 66,
+  "labels": "37b72699a2a1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 20,
+        "fp": 3,
+        "ap50": 66.4,
+        "recall": 60.6,
+        "precision": 87.0
+      },
+      "car": {
+        "support": 108,
+        "tp": 63,
+        "fp": 22,
+        "ap50": 66.7,
+        "recall": 58.3,
+        "precision": 74.1
+      },
+      "all": {
+        "support": 141,
+        "tp": 83,
+        "fp": 25,
+        "ap50": 66.6,
+        "recall": 58.9,
+        "precision": 76.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}
